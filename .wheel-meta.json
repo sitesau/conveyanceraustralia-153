@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1027,
+  "structure": "umbrella",
+  "slug": "conveyanceraustralia-153",
+  "project": "conveyancing-services-australia-how-to-choose-1681d539485c00460",
+  "parent_t1_ref": "conveyanceraustralia-012",
+  "node_role": "buffer",
+  "money_target": "conveyanceraustralia.com.au",
+  "primary_kw": "conveyancing services australia how to choose",
+  "intended_url": "https://sitesau.github.io/conveyanceraustralia-153/",
+  "tier": "T2",
+  "writeback_nonce": "3254b15eddd76f5d",
+  "links": [
+    {
+      "target_url": "https://cloudsites-hub.pages.dev/sites-01/conveyancing-services-australia/",
+      "anchor": "Conveyancing Services Australia: 2026 Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
